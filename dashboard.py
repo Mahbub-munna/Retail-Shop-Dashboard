@@ -15,14 +15,16 @@ location_filter = st.selectbox(
 )
 
 ## Line Chart
-df = df[df["location"] == location_filter]
+monthly_orders = df.groupby("month")["total_orders"].sum().reset_index()
+
 line_fig = px.line(
-    df,
+    monthly_orders,
     x="month",
     y="total_orders",
     markers=True,
     title="Monthly Orders Trend"
 )
+
 
 ## Bar chart
 bar_data = df.groupby("category")["cart_value"].sum().reset_index()
