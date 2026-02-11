@@ -4,7 +4,7 @@ import plotly.express as px
 
 st.set_page_config(layout="wide")
 
-st.title("Retail_shop Analytics Dashboard")
+st.title("Retail Performance Intelligence Dashboard")
 st.caption("Analytics by Mahbub Alahi Munna")
 
 df = pd.read_csv("Retail_shop_Dataset_for_Dashboard.csv")
